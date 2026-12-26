@@ -92,3 +92,6 @@
   "git.terminalAuthentication": true,
   "github.gitAuthentication": true,
   "github.gitProtocol": "https"
+  "git.terminalAuthentication": false,
+  "github.gitAuthentication": false
+  "terminal.integrated.defaultProfile.linux": "bash"
