@@ -1,0 +1,15 @@
+<<<<<<< HEAD
+.env
+.venv/
+__pycache__/
+=======
+.DS_Store
+node_modules
+.tmp
+npm-debug.log
+
+philosophers/*
+.env
+
+chapter_2/indices/*
+>>>>>>> 046b578594121219edbe12a99e592af3a7374172
